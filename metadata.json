@@ -1,0 +1,6 @@
+{
+  "name": "Sunny Terrace",
+  "description": "A Pixar-style 3D animated short film set in a cozy terraced miniature diorama with bouncy satin-vinyl chibi characters, warm diffused sunlight, and 24fps theatrical slapstick animation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
